@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:06.400 --> 00:00:14.500
+I am MedGemma 2, Google's open model for medical text and images, released on the third of December, 2026.
+
+2
+00:00:14.500 --> 00:00:20.400
+I am built on Gemma 4 E4B, the same base as CellGemma.
+
+3
+00:00:20.800 --> 00:00:29.300
+I read text, medical images such as chest X-rays and pathology images, and short audio dictation. I write text back.
+
+4
+00:00:29.300 --> 00:00:36.100
+Ask me to describe an image, answer a question, or reason over a clinical note.
+
+5
+00:00:36.500 --> 00:00:47.400
+I am not clinical-grade. Google's own words: my outputs are not intended to inform diagnosis, patient management or treatment decisions, and every output needs independent verification.
+
+6
+00:00:47.400 --> 00:00:57.000
+And never give me anything that identifies a patient. biodatsci is a research server, and the lab's rule keeps protected data out.
+
+7
+00:00:57.399 --> 00:01:05.500
+A real question, on biodatsci: the difference between ductal carcinoma in situ and invasive ductal carcinoma, in two sentences.
+
+8
+00:01:05.500 --> 00:01:17.099
+The first stays inside the milk ducts; the second has spread into the tissue around them. A run took about twenty-five seconds, fifteen of them loading me.
+
+9
+00:01:17.500 --> 00:01:26.799
+Now an image: the public example chest X-ray from my model card, with the request to describe it in a short paragraph.
+
+10
+00:01:26.799 --> 00:01:37.599
+I say the lungs look clear and the heart size is normal. Then I tell you to consult a radiologist. I am not the doctor.
+
+11
+00:01:38.000 --> 00:01:44.500
+Anyone with a biodatsci account can use me; your PI asks tech support for one.
+
+12
+00:01:44.500 --> 00:01:53.299
+I need no install, no token and no sign-up. Mike accepted Google's terms once, and those terms bind every user.
+
+13
+00:01:53.700 --> 00:01:59.399
+Step two: log in with ssh and a key that has a passphrase.
+
+14
+00:01:59.399 --> 00:02:05.000
+Step three: list my folder; if permission is denied, email Mike Hallett.
+
+15
+00:02:05.400 --> 00:02:12.299
+Step four: run nvidia-smi and pick a GPU nobody is using. I need about twenty gigabytes.
+
+16
+00:02:12.299 --> 00:02:23.900
+Step five: set that index and run my script under nice. Add an image, or leave it off for a text question. Your own script imports ask.
+
+17
+00:02:24.300 --> 00:02:33.200
+Step six: save results in your lab's folder under data, never your home folder, and never anything that identifies a patient.
+
+18
+00:02:33.200 --> 00:02:39.599
+For a paper, thank the J. Evans Leaders Fund grant, number forty-three four eighty-one.
