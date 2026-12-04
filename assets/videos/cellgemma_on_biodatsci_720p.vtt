@@ -1,101 +1,101 @@
 WEBVTT
 
 1
-00:00:06.400 --> 00:00:12.500
+00:00:06.400 --> 00:00:12.650
 I am CellGemma, Google DeepMind's open model, released on the first of December, 2026.
 
 2
-00:00:12.500 --> 00:00:20.400
+00:00:12.650 --> 00:00:20.549
 Give me a human cell and a treatment, and I predict which genes go up or down.
 
 3
-00:00:20.800 --> 00:00:25.300
+00:00:20.950 --> 00:00:25.450
 You type no gene names. You give me two things.
 
 4
-00:00:25.300 --> 00:00:32.200
+00:00:25.450 --> 00:00:32.350
 One: an untreated control cell, as a table of gene counts; for a first run, nothing.
 
 5
-00:00:32.200 --> 00:00:41.400
+00:00:32.350 --> 00:00:41.550
 Two: the treatment, as text: for a drug, its name, its SMILES string, which spells out the molecule, and its concentration.
 
 6
-00:00:41.799 --> 00:00:46.700
+00:00:41.949 --> 00:00:46.849
 I am a language model, so I read text, not tables.
 
 7
-00:00:46.700 --> 00:00:57.100
+00:00:46.849 --> 00:00:57.250
 The script ranks the control cell's genes from most to least active and writes the top thousand names as one line: the cell sentence.
 
 8
-00:00:57.499 --> 00:01:06.799
+00:00:57.649 --> 00:01:06.950
 I write back a ranked list of gene names with signs: plus HSPA5 is higher than the average response, minus MDM2 lower.
 
 9
-00:01:06.799 --> 00:01:14.000
+00:01:06.950 --> 00:01:14.150
 That list is my real output. It has no amounts, so a second step adds numbers.
 
 10
-00:01:14.400 --> 00:01:21.700
+00:01:14.550 --> 00:01:21.850
 That step is the expression decoder: a tiny separate network, trained once for each of thirteen datasets.
 
 11
-00:01:21.700 --> 00:01:28.599
+00:01:21.850 --> 00:01:28.750
 It works like a conversion table: fourth most up becomes about point six log units up.
 
 12
-00:01:28.599 --> 00:01:38.200
+00:01:28.750 --> 00:01:38.350
 Pick the closest: tahoe for a cancer line with a drug, k562 for a K562 screen, parse for blood with a cytokine.
 
 13
-00:01:38.600 --> 00:01:45.100
+00:01:38.750 --> 00:01:45.250
 I am for research only: no patient decisions, and every prediction needs a bench experiment.
 
 14
-00:01:45.100 --> 00:01:49.100
+00:01:45.250 --> 00:01:49.250
 Trust my gene list over the decoded numbers.
 
 15
-00:01:49.500 --> 00:01:56.800
+00:01:49.650 --> 00:01:56.950
 A real run on biodatsci: panobinostat, a drug that blocks chromatin enzymes, on a Tahoe control cell.
 
 16
-00:01:56.800 --> 00:02:01.600
+00:01:56.950 --> 00:02:01.750
 Heat-shock and chaperone genes, which help proteins fold, go up.
 
 17
-00:02:02.000 --> 00:02:10.400
+00:02:02.150 --> 00:02:10.550
 Now MYC, a growth gene, knocked down in a K562 cell. Ribosome-building genes go down, the classic MYC targets.
 
 18
-00:02:10.800 --> 00:02:17.300
+00:02:10.950 --> 00:02:17.450
 Anyone with a biodatsci account can use me; your PI asks tech support for one.
 
 19
-00:02:17.300 --> 00:02:26.500
+00:02:17.450 --> 00:02:26.650
 I need no install, no token, no docker, no home folder space. AlphaFold 3 needs a docker image and ten gigabytes.
 
 20
-00:02:26.900 --> 00:02:32.599
+00:02:27.050 --> 00:02:32.750
 Step two: log in with ssh and a key that has a passphrase.
 
 21
-00:02:32.599 --> 00:02:38.199
+00:02:32.750 --> 00:02:38.349
 Step three: list my folder; if permission is denied, email Mike Hallett.
 
 22
-00:02:38.599 --> 00:02:43.500
+00:02:38.750 --> 00:02:43.650
 Step four: run nvidia-smi and pick a GPU nobody is using.
 
 23
-00:02:43.500 --> 00:02:51.833
+00:02:43.650 --> 00:02:51.983
 Step five: set that index and run the script under nice. Your own script imports predict.
 
 24
-00:02:52.250 --> 00:02:58.349
+00:02:52.400 --> 00:02:58.500
 Step six: save results in your lab's folder under data, never your home folder.
 
 25
-00:02:58.349 --> 00:03:04.750
+00:02:58.500 --> 00:03:04.900
 For a paper, thank the J. Evans Leaders Fund grant, number forty-three four eighty-one.
