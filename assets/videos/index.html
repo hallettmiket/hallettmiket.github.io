@@ -25,49 +25,79 @@
 <main>
   <h1>Murmurent videos and news</h1>
   <p>Short videos for learning <a href="https://github.com/hallettmiket/murmurent">Murmurent</a>, and what is new.
-  Captions are in the picture; every terminal and chat scene is a real run. Each video says which release it was
-  checked against; when a video and the written documentation disagree, the documentation is right:
-  <a href="https://mikehallett.science/murmurent/">mikehallett.science/murmurent</a>.</p>
+  Captions are in the picture; every terminal and chat scene is a real run.</p>
 
+  <p>Grouped by theme. Each agent's movie is about two minutes: what the agent does, what it will not do,
+  one real run, and how to use it through Claude Code.</p>
   <h2>Start here</h2>
+  <p>What Murmurent is, and how you work with it through Claude Code.</p>
   <table>
     <tr><th>Video</th><th>Length</th><th>What it covers</th></tr>
     <tr><td><a href="https://mikehallett.science/assets/videos/murmurent_getting_started.html">Getting started with Murmurent</a></td><td>7:10</td><td>What Murmurent is, installing it, saying who you are, setting up a folder, the agents, and joining a lab or a centre. <span class="small">(checked against 2026.11.0)</span></td></tr>
-    <tr><td><a href="https://mikehallett.science/assets/videos/murmurent_thesis_package.html">A thesis an examiner can question</a></td><td>6:20</td><td>Paper packages, thesis packages and the docent. Who is in the room at a defence, how every claim is mapped to its evidence, what the candidate runs, how an examiner questions the package. <span class="small">(checked against 2026.11.0)</span></td></tr>
     <tr><td><a href="https://mikehallett.science/assets/videos/murmurent_claude_code.html">Working through Claude Code</a></td><td>2:09</td><td>You type plain English to Claude Code, name an agent when you want one, read the first line of every reply for the answer, and keep what you find in your own notebook and oracle. <span class="small">(checked against 2026.11.0)</span></td></tr>
+  </table>
+  <h2>Everyday work</h2>
+  <p>Saving your work, telling your project where things stand, your notebook, and where big files live.</p>
+  <table>
+    <tr><th>Video</th><th>Length</th><th>What it covers</th></tr>
     <tr><td><a href="https://mikehallett.science/assets/videos/murmurent_push.html">Backing up with /murmurent-push</a></td><td>2:06</td><td>The two backup skills: the checks that keep an access key or a large data file from leaving, backing up a whole project at once, and the note to the project&#x27;s channel. <span class="small">(checked against 2026.11.0)</span></td></tr>
     <tr><td><a href="https://mikehallett.science/assets/videos/murmurent_update_me.html">A status update with /murmurent-update-me</a></td><td>2:11</td><td>The status-update skill: a plain-English note for the project&#x27;s channel, built from facts the computer reads fresh each time, what stays out of the channel, and the dry run that shows the note without posting it. <span class="small">(checked against 2026.11.0)</span></td></tr>
-    <tr><td><a href="https://mikehallett.science/assets/videos/murmurent_course.html">Learning a subject with teacher course</a></td><td>2:18</td><td>The teacher&#x27;s course mode: an interview for your goal, lessons you mark up, a quiz in each, and a record of what you have shown you know, so nothing is taught twice. <span class="small">(checked against 2026.11.0)</span></td></tr>
-    <tr><td><a href="https://mikehallett.science/assets/videos/murmurent_mayor_tools.html">The mayor&#x27;s and PI&#x27;s tools</a></td><td>2:27</td><td>The three administrative skills: priming context before admin work, processing an encrypted join request with an explicit decision, and resetting a machine after a backup and a dry run. <span class="small">(checked against 2026.11.0)</span></td></tr>
     <tr><td><a href="https://mikehallett.science/assets/videos/murmurent_notebook.html">Your lab notebook</a></td><td>2:52</td><td>A bench scientist&#x27;s day with the lab notebook: the experimental design if you like, a gel photo from the phone, a voice note with gloves on, a prompt written in Obsidian and sent to Claude Code with one keystroke, the day recalled, and a report for the supervisor. Natural language throughout; the commands as footnotes. <span class="small">(checked against 2026.11.1)</span></td></tr>
     <tr><td><a href="https://mikehallett.science/assets/videos/murmurent_data_root.html">The data root: where big files live</a></td><td>2:52</td><td>Murmurent&#x27;s third tier of memory: the lab&#x27;s data root on its server, what immutable, append_only, modifiable, mothballed, release, cottage, tools and db are for, how a project&#x27;s folders mirror its repository, what the hooks refuse, and the layout check. <span class="small">(checked against 2026.11.0)</span></td></tr>
   </table>
-
-  <h2>One short video per agent</h2>
-  <p>Each one: what the agent does, what it will not do, one real run, and how to use it through Claude Code.
-  In the order a new member meets them.</p>
+  <h2>Memory and the literature</h2>
+  <p>What you and your lab have learned, what has been published, and what is new.</p>
   <table>
-    <tr><th>Agent</th><th>Length</th><th>In one line</th></tr>
+    <tr><th>Video</th><th>Length</th><th>What it covers</th></tr>
     <tr><td><span class="avatar" aria-hidden="true">🔮</span><a href="murmurent_agent_oracle.html">The oracle</a></td><td>2:12</td><td>Your personal research memory</td></tr>
-    <tr><td><span class="avatar" aria-hidden="true">📚</span><a href="murmurent_agent_bookworm.html">The bookworm</a></td><td>2:37</td><td>Finds the papers and the database records your project needs, and checks each one against its source</td></tr>
-    <tr><td><span class="avatar" aria-hidden="true">⚔️</span><a href="murmurent_agent_adversary.html">The adversary</a></td><td>2:46</td><td>The sceptical reviewer who tries to break your result before a referee does</td></tr>
-    <tr><td><span class="avatar" aria-hidden="true">🎨</span><a href="murmurent_agent_artist.html">The artist</a></td><td>1:49</td><td>Figures, reports and slides made from your real results</td></tr>
-    <tr><td><span class="avatar" aria-hidden="true">✒️</span><a href="murmurent_agent_scribe.html">The scribe</a></td><td>2:53</td><td>Scientific writing in your lab&#x27;s own voice</td></tr>
-    <tr><td><span class="avatar" aria-hidden="true">🎓</span><a href="murmurent_agent_teacher.html">The teacher</a></td><td>3:06</td><td>Plain words, like Feynman: in a minute in chat, on a page with a quiz, or over weeks</td></tr>
     <tr><td><span class="avatar" aria-hidden="true">📜</span><a href="murmurent_agent_lab_oracle.html">The lab oracle</a></td><td>1:47</td><td>The lab&#x27;s shared memory</td></tr>
-    <tr><td><span class="avatar" aria-hidden="true">⚒️</span><a href="murmurent_agent_blacksmith.html">The blacksmith</a></td><td>1:57</td><td>Runs the analysis on your own data and shows you the code</td></tr>
-    <tr><td><span class="avatar" aria-hidden="true">🧭</span><a href="murmurent_agent_conscience.html">The conscience</a></td><td>2:59</td><td>Equity, diversity, inclusion and decolonization review that says where every finding comes from</td></tr>
-    <tr><td><span class="avatar" aria-hidden="true">⚖️</span><a href="murmurent_agent_lawyer.html">The lawyer</a></td><td>2:55</td><td>Patents, and whether your project&#x27;s data may move or be shared</td></tr>
+    <tr><td><span class="avatar" aria-hidden="true">📚</span><a href="murmurent_agent_bookworm.html">The bookworm</a></td><td>2:37</td><td>Finds the papers and the database records your project needs, and checks each one against its source</td></tr>
+    <tr><td><span class="avatar" aria-hidden="true">🔭</span><a href="murmurent_agent_lookout.html">The lookout</a></td><td>3:00</td><td>Reads where new agentic-AI techniques appear and reports the few worth a look</td></tr>
+  </table>
+  <h2>Analysis and code</h2>
+  <p>The blacksmith builds the analysis; the inspector tests that code before anyone relies on it and sends each defect back to the blacksmith to fix; the millwright runs the big jobs on the cluster.</p>
+  <table>
+    <tr><th>Video</th><th>Length</th><th>What it covers</th></tr>
+    <tr><td><span class="avatar" aria-hidden="true">⚒️</span><a href="murmurent_agent_blacksmith.html">The blacksmith</a></td><td>2:22</td><td>Answers questions with data: statistics, models and pipelines, with the code beside each result</td></tr>
+    <tr><td><span class="avatar" aria-hidden="true">🔍</span><a href="murmurent_agent_inspector.html">The inspector</a></td><td>2:49</td><td>Tests whether code does what it claims, before anyone relies on it</td></tr>
     <tr><td><span class="avatar" aria-hidden="true">🔧</span><a href="murmurent_agent_millwright.html">The millwright</a></td><td>2:07</td><td>Gets a new member&#x27;s computer connected to the lab, and sets up each new project</td></tr>
-    <tr><td><span class="avatar" aria-hidden="true">🏗️</span><a href="murmurent_agent_centre_millwright.html">The centre millwright</a></td><td>1:47</td><td>Keeps every project&#x27;s access consistent across the centre</td></tr>
-    <tr><td><span class="avatar" aria-hidden="true">🧮</span><a href="murmurent_agent_judge.html">The judge</a></td><td>2:23</td><td>Puts several answers to one question side by side, with who found what</td></tr>
-    <tr><td><span class="avatar" aria-hidden="true">🗂️</span><a href="murmurent_agent_registrar.html">The registrar</a></td><td>1:51</td><td>The centre&#x27;s one list of labs, cores and collaborations</td></tr>
-    <tr><td><span class="avatar" aria-hidden="true">🛡️</span><a href="murmurent_agent_security_guard.html">The security guard</a></td><td>2:25</td><td>Checks what leaves your lab for passwords and patient data</td></tr>
-    <tr><td><span class="avatar" aria-hidden="true">📋</span><a href="murmurent_agent_clerk.html">The clerk</a></td><td>2:58</td><td>Ask it anything about your institution; it reads the answer off the institution&#x27;s own pages</td></tr>
-    <tr><td><span class="avatar" aria-hidden="true">🗺️</span><a href="murmurent_agent_docent.html">The docent</a></td><td>2:06</td><td>Answers questions about a paper or thesis with the exact place in the work</td></tr>
-    <tr><td><span class="avatar" aria-hidden="true">⛏️</span><a href="murmurent_agent_prospector.html">The prospector</a></td><td>3:06</td><td>Finds the funding you may apply for, reading each opportunity off the funder&#x27;s own page</td></tr>
+  </table>
+  <h2>Checking the work</h2>
+  <p>The science, the record a paper rests on, equity and bias, leaks of secrets or patient data, and patents.</p>
+  <table>
+    <tr><th>Video</th><th>Length</th><th>What it covers</th></tr>
+    <tr><td><span class="avatar" aria-hidden="true">⚔️</span><a href="murmurent_agent_adversary.html">The adversary</a></td><td>2:46</td><td>The sceptical reviewer who tries to break your result before a referee does</td></tr>
     <tr><td><span class="avatar" aria-hidden="true">🕵️</span><a href="murmurent_agent_detective.html">The detective</a></td><td>2:58</td><td>Whether the record a manuscript rests on is real and reachable</td></tr>
-    <tr><td><span class="avatar" aria-hidden="true">🔭</span><a href="murmurent_agent_lookout.html">The lookout</a></td><td>2:34</td><td>Reads where new agentic-AI techniques appear and reports the few worth a look</td></tr>
+    <tr><td><span class="avatar" aria-hidden="true">🧭</span><a href="murmurent_agent_conscience.html">The conscience</a></td><td>2:59</td><td>Equity, diversity, inclusion and decolonization review that says where every finding comes from</td></tr>
+    <tr><td><span class="avatar" aria-hidden="true">🛡️</span><a href="murmurent_agent_security_guard.html">The security guard</a></td><td>2:25</td><td>Checks what leaves your lab for passwords and patient data</td></tr>
+    <tr><td><span class="avatar" aria-hidden="true">⚖️</span><a href="murmurent_agent_lawyer.html">The lawyer</a></td><td>2:55</td><td>Patents, and whether your project&#x27;s data may move or be shared</td></tr>
+  </table>
+  <h2>Writing, teaching and theses</h2>
+  <p>Manuscripts, figures, explanations and courses, and a thesis an examiner can question.</p>
+  <table>
+    <tr><th>Video</th><th>Length</th><th>What it covers</th></tr>
+    <tr><td><span class="avatar" aria-hidden="true">✒️</span><a href="murmurent_agent_scribe.html">The scribe</a></td><td>2:53</td><td>Scientific writing in your lab&#x27;s own voice</td></tr>
+    <tr><td><span class="avatar" aria-hidden="true">🎨</span><a href="murmurent_agent_artist.html">The artist</a></td><td>1:49</td><td>Figures, reports and slides made from your real results</td></tr>
+    <tr><td><span class="avatar" aria-hidden="true">🎓</span><a href="murmurent_agent_teacher.html">The teacher</a></td><td>3:06</td><td>Plain words, like Feynman: in a minute in chat, on a page with a quiz, or over weeks</td></tr>
+    <tr><td><a href="https://mikehallett.science/assets/videos/murmurent_course.html">Learning a subject with teacher course</a></td><td>2:18</td><td>The teacher&#x27;s course mode: an interview for your goal, lessons you mark up, a quiz in each, and a record of what you have shown you know, so nothing is taught twice. <span class="small">(checked against 2026.11.0)</span></td></tr>
+    <tr><td><span class="avatar" aria-hidden="true">🗺️</span><a href="murmurent_agent_docent.html">The docent</a></td><td>2:06</td><td>Answers questions about a paper or thesis with the exact place in the work</td></tr>
+    <tr><td><a href="https://mikehallett.science/assets/videos/murmurent_thesis_package.html">A thesis an examiner can question</a></td><td>6:20</td><td>Paper packages, thesis packages and the docent. Who is in the room at a defence, how every claim is mapped to its evidence, what the candidate runs, how an examiner questions the package. <span class="small">(checked against 2026.11.0)</span></td></tr>
+  </table>
+  <h2>Your institution and funding</h2>
+  <p>Answers from your institution&#x27;s own pages, and the funding you may apply for.</p>
+  <table>
+    <tr><th>Video</th><th>Length</th><th>What it covers</th></tr>
+    <tr><td><span class="avatar" aria-hidden="true">📋</span><a href="murmurent_agent_clerk.html">The clerk</a></td><td>2:58</td><td>Ask it anything about your institution; it reads the answer off the institution&#x27;s own pages</td></tr>
+    <tr><td><span class="avatar" aria-hidden="true">⛏️</span><a href="murmurent_agent_prospector.html">The prospector</a></td><td>3:06</td><td>Finds the funding you may apply for, reading each opportunity off the funder&#x27;s own page</td></tr>
+  </table>
+  <h2>Running the lab and the centre</h2>
+  <p>For the PI and the centre&#x27;s mayor: members, projects, the registry and shared questions.</p>
+  <table>
+    <tr><th>Video</th><th>Length</th><th>What it covers</th></tr>
+    <tr><td><a href="https://mikehallett.science/assets/videos/murmurent_mayor_tools.html">The mayor&#x27;s and PI&#x27;s tools</a></td><td>2:27</td><td>The three administrative skills: priming context before admin work, processing an encrypted join request with an explicit decision, and resetting a machine after a backup and a dry run. <span class="small">(checked against 2026.11.0)</span></td></tr>
+    <tr><td><span class="avatar" aria-hidden="true">🏗️</span><a href="murmurent_agent_centre_millwright.html">The centre millwright</a></td><td>1:47</td><td>Keeps every project&#x27;s access consistent across the centre</td></tr>
+    <tr><td><span class="avatar" aria-hidden="true">🗂️</span><a href="murmurent_agent_registrar.html">The registrar</a></td><td>1:51</td><td>The centre&#x27;s one list of labs, cores and collaborations</td></tr>
+    <tr><td><span class="avatar" aria-hidden="true">🧮</span><a href="murmurent_agent_judge.html">The judge</a></td><td>2:23</td><td>Puts several answers to one question side by side, with who found what</td></tr>
   </table>
 
   <h2>News</h2>
