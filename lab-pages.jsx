@@ -465,6 +465,12 @@ In fact, the Schulich School of Medicine and Dentistry has hired quite a few Dat
 ];
 
 const SOFTWARE_LIST = [
+  { name: 'Murmurent', year: 2026, authors: 'T Wu, TS Browne, M Hallett et al.',
+    desc: 'Shared software that sits underneath an agentic AI tool such as Claude Code and gives a lab what biomedical research needs from it: specialist agents for statistics, figures, literature and methods review, a memory of research decisions, a record of who did what and why, and data rules applied for every member. Accepted in the Computational and Structural Biotechnology Journal.',
+    links: [['GitHub','https://github.com/hallettmiket/murmurent'],['Documentation','https://mikehallett.science/murmurent/'],['bioRxiv','https://www.biorxiv.org/content/10.64898/2026.09.24.753565v1']], tags: ['Claude Code','AI','Agents'] },
+  { name: 'Faraday', year: 2026, authors: 'TS Browne, M Hallett',
+    desc: 'Agentic AI that stays within Western, for research data that cannot be sent to an AI company. Open-source agentic AI harnesses (Qwen Code and OpenCode) run an open model on a GPU at Western, controlled by Murmurent, and reach the web only through one logged gateway. Still being built; it holds no health data, and wider use waits on Western\'s review.',
+    links: [['Slides','https://mikehallett.science/assets/faraday_2026_11_presentation.html?v=20261126']], tags: ['AI','Agents','Privacy'] },
   { name: 'generic_cc', year: 2026, authors: 'M Hallett',
     desc: 'Shared Claude Code infrastructure for the Hallett Lab — agents, rules, and configuration for agentic AI workflows. A starting point for building lab-specific agentic AI environments using Claude Code.',
     links: [['GitHub','https://github.com/hallettmiket/generic_cc']], tags: ['Claude Code','AI','Agents'] },
@@ -534,12 +540,9 @@ const CURRENT_MEMBERS = [
   { name: 'Harry Zhang', role: 'MSc candidate', img: 'team/harry.jpg',
     desc: 'Harry is an MSc candidate working on Candescence — developing novel generative deep learning approaches for quantitative morphology profiling of Candida albicans. His work combines computer vision with single-cell biology to characterize fungal phenotypic heterogeneity.',
     links: [['Email','mailto:wzhan564@uwo.ca']] },
-  { name: 'Joseph Kozman', role: 'Undergraduate researcher, NSERC USRA', img: 'team/joseph_kozman.jpeg',
-    desc: 'Joseph is working on COIN-flow: a genetic perturbation system based on flow cytometry sorting, designed to enable high-throughput CRISPR-based functional screens by coupling perturbation identity with cellular phenotype readouts.',
-    links: [['Email','mailto:jkozman@uwo.ca']] },
-  { name: 'Noor Simsam', role: 'Research Assistant', img: 'team/noor_simsam.png',
-    desc: 'Noor is developing clinical software for integrating molecular expression data with clinicopathological information to calculate individualized radiotherapy benefit scores for women diagnosed with ductal carcinoma in situ (DCIS).',
-    links: [] },
+  { name: 'Timothy Wu', role: 'MSc candidate', img: 'team/timothy_wu.jpg',
+    desc: 'Timothy is an MSc candidate in the lab and first co-author of the Murmurent paper, accepted in the Computational and Structural Biotechnology Journal: shared software that gives a lab the agents, memory and data rules it needs to use agentic AI for biomedical research.',
+    links: [['Murmurent','https://github.com/hallettmiket/murmurent']] },
 ];
 
 const ALUMNI_GROUPS = [
@@ -550,6 +553,7 @@ const ALUMNI_GROUPS = [
     ['Yassmin Ibrahim','Undergraduate researcher'],
     ['Julia Jacob','Undergraduate researcher'],
     ['Karen Jose','Undergraduate researcher'],
+    ['Joseph Kozman','Undergraduate researcher, NSERC USRA'],
     ['Rajan Leung','Undergraduate researcher'],
     ['Jonathan Li','Undergraduate thesis, Computer Science'],
     ['Jacob Madeira','Undergraduate researcher'],
@@ -562,6 +566,7 @@ const ALUMNI_GROUPS = [
     ['Aryamaan Saha','MITACS Globalink Scholar (IIT Madras)'],
     ['Remi Sampaleanu','Undergraduate researcher, NSERC USRA'],
     ['Jose Renzo Delos Santos','Undergraduate researcher'],
+    ['Noor Simsam','Research assistant'],
     ['Binh Tran','Undergraduate researcher'],
     ['Maddy Trim','Undergraduate thesis'],
     ['Madelyn Wong','Undergraduate thesis'],
