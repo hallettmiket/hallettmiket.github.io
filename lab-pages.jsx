@@ -90,6 +90,28 @@ const MdContent = ({ text }) => {
 // ── DATA ──────────────────────────────────────────────────────────────────────
 
 const BLOG_POSTS = [
+  { date: 'Dec 19, 2026', title: 'Murmurent accepted in the Computational and Structural Biotechnology Journal', tags: ['AI', 'Murmurent', 'Paper'],
+    content: `### Our murmurent paper has been accepted
+
+"An agentic AI environment to support biomedical research in collaborative academic environments" has been accepted for publication in the **Computational and Structural Biotechnology Journal**. The preprint has been on bioRxiv since 29 September.
+
+Agentic AI tools such as Claude Code can now design an analysis, write the code, run it and draft the methods. They were built for software engineers, though, and a lab that wants to use them for biomedical research still has to work out its own procedures, data rules and safeguards. Murmurent is shared software that sits underneath the agentic AI and supplies those, so that each lab does not have to build them on its own:
+
+- **Specialist agents** for statistics and code, figures, literature searches, methods review, and equity, diversity, inclusion and decolonization review.
+- **A memory** that keeps a lab's research decisions, so the next session starts from what has already been learned and does not repeat a dead end.
+- **A record** of who did what and why.
+- **Data rules applied for every member**: original data cannot be changed, and results are added to rather than overwritten.
+- **Projects shared across people and labs**, each group keeping control of its own members and data.
+
+The paper follows the system through a real project: a search for inhibitors of Pin1, a protein whose shallow active site makes it hard to target with a drug.
+
+Timothy Wu, Tyler S. Browne and colleagues, with Michael T. Hallett. Murmurent is open source.
+
+- **[Read the preprint on bioRxiv](https://www.biorxiv.org/content/10.64898/2026.09.24.753565v1)**. Free to read, under a CC BY licence.
+- **[Murmurent on GitHub](https://github.com/hallettmiket/murmurent)**. The code, the agents and the documentation.
+
+We will add the link to the journal version here when it is published.`,
+  },
   { date: 'Nov 26, 2026', title: 'Faraday: agentic AI that stays within Western', tags: ['AI', 'Murmurent'],
     slides: 'https://mikehallett.science/assets/faraday_2026_11_presentation.html?v=20261126',
     content: `### A local home for AI agents, for research data that cannot leave Western
