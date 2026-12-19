@@ -541,7 +541,7 @@ const CURRENT_MEMBERS = [
     desc: 'Harry is an MSc candidate working on Candescence — developing novel generative deep learning approaches for quantitative morphology profiling of Candida albicans. His work combines computer vision with single-cell biology to characterize fungal phenotypic heterogeneity.',
     links: [['Email','mailto:wzhan564@uwo.ca']] },
   { name: 'Timothy Wu', role: 'MSc candidate', img: 'team/timothy_wu.jpg',
-    desc: 'Timothy is an MSc candidate in the lab and first co-author of the Murmurent paper, accepted in the Computational and Structural Biotechnology Journal: shared software that gives a lab the agents, memory and data rules it needs to use agentic AI for biomedical research.',
+    desc: 'Timothy is an MSc candidate co-supervised by Dr. Kun Ping Lu. He works on inhibitors of PIN1, a protein whose shallow active site makes it hard to target with a drug. He is first co-author of the Murmurent paper, accepted in the Computational and Structural Biotechnology Journal: shared software that gives a lab the agents, memory and data rules it needs to use agentic AI for biomedical research.',
     links: [['Murmurent','https://github.com/hallettmiket/murmurent']] },
 ];
 
